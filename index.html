@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Deal Flow</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="manifest" href="manifest.json"/>
+</head>
+<body>
+
+<header>
+  <h1>Deal Flow</h1>
+  <p>Conversation → Action → Close</p>
+</header>
+
+<section class="form">
+  <input id="name" placeholder="Name" />
+  <input id="role" placeholder="Role (Buyer, Advisor, etc.)" />
+
+  <select id="stage">
+    <option>Not Contacted</option>
+    <option>Contacted</option>
+    <option>Replied</option>
+    <option>Call Scheduled</option>
+    <option>Demo Complete</option>
+    <option>In Discussion</option>
+    <option>Closed</option>
+    <option>Dead</option>
+  </select>
+
+  <textarea id="lastInteraction" placeholder="Last Interaction"></textarea>
+  <textarea id="insight" placeholder="Key Insight"></textarea>
+  <textarea id="nextAction" placeholder="Next Action"></textarea>
+
+  <button onclick="addDeal()">Add</button>
+</section>
+
+<section id="list"></section>
+
+<script src="app.js"></script>
+</body>
+</html>
